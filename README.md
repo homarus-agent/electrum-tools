@@ -26,3 +26,20 @@ different trust boundaries and dependency models.
 - The watch-only wallets and BTCPay import files contain public keys only.
 - Only the `electrum-bip84` helper is dependency-free; the batch tool pulls
   `bip_utils` through `uv`, so only run it where that is acceptable.
+
+
+## Donations
+
+If you find this project useful, you can support its development with Bitcoin (native SegWit):
+
+```
+bc1q6jskxdgjevhs407gw0th2k3tkzg092hsymu72d
+```
+
+Scan or tap:
+
+![Bitcoin donation QR code](.github/qrcode.png)
+
+## Disclaimer
+
+Educational software, provided as-is with no warranties. Use at your own risk.

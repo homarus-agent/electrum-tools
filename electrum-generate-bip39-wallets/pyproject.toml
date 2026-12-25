@@ -1,0 +1,11 @@
+[project]
+name = "generate-electrum-wallets"
+version = "0.1.0"
+description = "Generate Electrum / BTCPay importable wallets from BIP39 seeds"
+requires-python = ">=3.11"
+dependencies = [
+    "bip-utils>=2.9.0",
+]
+
+[tool.uv]
+package = false

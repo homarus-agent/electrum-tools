@@ -57,3 +57,18 @@ Treat them as secrets: only use test seeds, or run this on a trusted, offline
 machine, and never commit the `wallets/` directory. The BTCPay import files are
 public-only and safe to move around. Use `--watch-only` to omit private keys.
 
+## Donations
+
+If you find this project useful, you can support its development with Bitcoin.
+
+```
+bc1q6jskxdgjevhs407gw0th2k3tkzg092hsymu72d
+```
+
+Scan or tap:
+
+![Bitcoin donation QR code](bc1q6jskxdgjevhs407gw0th2k3tkzg092hsymu72d.png)
+
+## Disclaimer
+
+Educational software, provided as-is with no warranties. Use at your own risk.

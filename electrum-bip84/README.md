@@ -101,3 +101,19 @@ with `m/84'/0'/0'/0/0` in your source wallet.
 - When spending, use coin control to spend all coins from an address at once, and send any change to a new address.
 
 See the comments at the top of each script for full details.
+
+## Donations
+
+If you find this project useful, you can support its development with Bitcoin.
+
+```
+bc1q6jskxdgjevhs407gw0th2k3tkzg092hsymu72d
+```
+
+Scan or tap:
+
+![Bitcoin donation QR code](bc1q6jskxdgjevhs407gw0th2k3tkzg092hsymu72d.png)
+
+## Disclaimer
+
+Educational software, provided as-is with no warranties. Use at your own risk.
